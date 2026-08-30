@@ -1,0 +1,9 @@
+run: "node index.js"
+seed: "node seed.js"
+test: "node test-webhook.js 1 && node test-forged-webhook.js"
+base_url: "http://localhost:3000"
+endpoints:
+  - "POST /generate"
+  - "GET /usage"
+  - "POST /checkout"
+  - "POST /webhooks/stripe"
